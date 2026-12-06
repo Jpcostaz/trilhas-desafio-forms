@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css?family=Poppins');
+
+body {
+    font-family: 'Poppins';
+}
+
+#staticArea {
+    background: #2135A6;
+}
+
+.container {
+    display: flex;
+    gap: 12px;
+}
+
+#forms {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#checkboxVerification {
+    display: flex;
+}
+
+.inscricaoForms {
+    display: flex;
+    justify-content: end;
+}

@@ -17,6 +17,13 @@ h2 {
 b {
     color: #E43A12;
 }
+
+span {
+    font-size: 14px;
+    color: #DC2626;
+    display: none;
+}
+
 p {
     font-size: 16px;
     color: #57534E;
@@ -173,4 +180,8 @@ button{
 #logoImg{
     width: 212.25px;
     height: 26.49px;
+}
+
+.validRule{
+    color: green;
 }

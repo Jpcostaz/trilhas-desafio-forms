@@ -28,7 +28,7 @@ A aplicação apresenta um formulário simples, permitindo praticar a construç�
 
 1. Clone este repositório:
    ```bash
-   git clone URL_DO_REPOSITORIO
+   git clone https://github.com/Jpcostaz/trilhas-desafio-forms.git
    ```
 2. Abra a pasta do projeto.
 3. Execute o arquivo `index.html` em seu navegador.

@@ -22,7 +22,7 @@ A aplicação apresenta um formulário simples, permitindo praticar a construç�
 
 ## 🌐 Acesse o projeto
 
-[Visualizar aplicação publicada](LINK_DO_SITE)
+[Visualizar aplicação publicada](https://jpcostaz.github.io/trilhas-desafio-forms/)
 
 ## 🚀 Como executar localmente
 
